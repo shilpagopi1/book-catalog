@@ -1,0 +1,86 @@
+---
+// Fullscreen Lightbox Zoom Modal for closely inspecting covers, typography, bookplates, and inscriptions.
+// Kept intentionally dark obsidian for glare-free archival inspection of white paper scans.
+---
+
+<div
+  id="lightbox-modal"
+  class="hidden fixed inset-0 z-50 bg-[#120e0b]/95 backdrop-blur-md flex-col"
+  role="dialog"
+  aria-modal="true"
+  aria-label="Fullscreen scan viewer"
+>
+  <!-- Lightbox Top Controls -->
+  <div class="flex items-center justify-between gap-4 px-4 sm:px-6 py-3.5 border-b border-cream/12 bg-espresso-deep/90">
+    <div class="flex items-center gap-3 min-w-0">
+      <span id="lightbox-counter" class="text-xs font-medium text-brass-bright tabular-nums shrink-0">
+        1 / 5
+      </span>
+      <span class="text-cream/25" aria-hidden="true">|</span>
+      <p id="lightbox-book-title" class="font-serif text-base sm:text-lg text-cream truncate"></p>
+    </div>
+
+    <div class="flex items-center gap-2 shrink-0">
+      <button
+        id="lightbox-zoom-btn"
+        type="button"
+        class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded text-xs text-cream/85 hover:text-cream bg-white/8 border border-cream/15 hover:border-brass-bright/60 transition cursor-pointer"
+      >
+        <svg class="w-3.5 h-3.5 text-brass-bright" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607ZM10.5 7.5v6m3-3h-6" />
+        </svg>
+        <span id="lightbox-zoom-label">Zoom 2×</span>
+      </button>
+
+      <button
+        id="lightbox-close-btn"
+        type="button"
+        aria-label="Close fullscreen viewer"
+        class="inline-flex items-center gap-1 px-3 py-1.5 rounded text-xs text-cream/85 hover:text-cream bg-white/8 border border-cream/15 hover:border-cream/35 transition cursor-pointer"
+      >
+        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+        </svg>
+        <span class="hidden sm:inline">Close</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Image Viewport -->
+  <div class="relative flex-1 min-h-0 flex items-center justify-center">
+    <button
+      id="lightbox-prev-btn"
+      type="button"
+      aria-label="Previous image"
+      class="absolute left-3 sm:left-5 z-20 p-2.5 rounded-full bg-espresso-deep/85 border border-cream/15 text-cream/85 hover:text-cream hover:border-brass-bright/60 transition cursor-pointer shadow-lg"
+    >
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" />
+      </svg>
+    </button>
+
+    <div
+      id="lightbox-scroll-area"
+      class="w-full h-full overflow-auto flex items-center justify-center p-6 sm:p-10 shelf-scroll"
+    >
+      <img
+        id="lightbox-img"
+        src=""
+        alt=""
+        data-zoomed="false"
+        class="max-h-full max-w-full object-contain rounded-[2px] shadow-[0_24px_60px_rgba(0,0,0,0.85)] cursor-zoom-in transition-all duration-250"
+      />
+    </div>
+
+    <button
+      id="lightbox-next-btn"
+      type="button"
+      aria-label="Next image"
+      class="absolute right-3 sm:right-5 z-20 p-2.5 rounded-full bg-espresso-deep/85 border border-cream/15 text-cream/85 hover:text-cream hover:border-brass-bright/60 transition cursor-pointer shadow-lg"
+    >
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+      </svg>
+    </button>
+  </div>
+</div>

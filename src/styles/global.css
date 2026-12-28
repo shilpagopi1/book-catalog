@@ -1,1 +1,489 @@
 @import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-desert: #efe5d2;
+  --color-desert-warm: #e6d8be;
+  --color-desert-card: #f7f1e5;
+  --color-desert-elevated: #fbf7ef;
+  --color-ink: #231b15;
+  --color-ink-muted: #524438;
+  --color-ink-soft: #786858;
+  --color-brass: #9e742e;
+  --color-brass-deep: #7a571c;
+  --color-brass-bright: #c9a152;
+  --color-espresso-deep: #171310;
+  --color-cream: #f5efe3;
+}
+
+@layer base {
+  html {
+    background-color: #efe5d2;
+    color: #231b15;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: #efe5d2;
+    background-image:
+      radial-gradient(ellipse 85% 50% at 50% 0%, rgba(252, 247, 236, 0.85), transparent 72%),
+      radial-gradient(ellipse 70% 45% at 85% 35%, rgba(217, 192, 152, 0.32), transparent 68%),
+      radial-gradient(ellipse 70% 50% at 15% 100%, rgba(196, 165, 118, 0.28), transparent 70%);
+    color: #231b15;
+    position: relative;
+  }
+
+  /* Subtle sun-baked desert sand / archival rag paper texture */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.045;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  ::selection {
+    background-color: rgba(158, 116, 46, 0.24);
+    color: #231b15;
+  }
+}
+
+/* Custom warm sandstone scrollbar for shelf horizontal scroll & panel body */
+.shelf-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(158, 116, 46, 0.42) rgba(214, 196, 168, 0.45);
+}
+.shelf-scroll::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.shelf-scroll::-webkit-scrollbar-track {
+  background: rgba(214, 196, 168, 0.45);
+  border-radius: 9999px;
+}
+.shelf-scroll::-webkit-scrollbar-thumb {
+  background: rgba(158, 116, 46, 0.45);
+  border-radius: 9999px;
+}
+.shelf-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(122, 87, 28, 0.72);
+}
+
+/* ============================================================
+   Featured Book Panel Smooth Expand / Collapse
+   ============================================================ */
+.book-panel-shell {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 420ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 300ms ease,
+    margin-bottom 420ms cubic-bezier(0.22, 1, 0.36, 1);
+  margin-bottom: 0;
+}
+
+.book-panel-shell[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  margin-bottom: 1.25rem;
+}
+
+.book-panel-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+
+.book-panel-card {
+  background:
+    linear-gradient(168deg, rgba(251, 247, 239, 0.98) 0%, rgba(244, 236, 222, 0.98) 100%);
+  border: 1px solid rgba(158, 116, 46, 0.28);
+  box-shadow:
+    0 20px 50px -12px rgba(64, 44, 24, 0.18),
+    0 6px 18px -6px rgba(64, 44, 24, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+
+.book-panel-swap {
+  animation: panelFadeIn 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes panelFadeIn {
+  from {
+    opacity: 0.35;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Prose styling for Markdown book overview body */
+.book-prose p {
+  color: #46392e;
+  font-size: 0.9375rem;
+  line-height: 1.72;
+  margin-bottom: 0.85rem;
+}
+
+.book-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.book-prose em {
+  color: #362b22;
+  font-style: italic;
+}
+
+.book-prose code {
+  font-size: 0.82rem;
+  color: #7a571c;
+  background: rgba(158, 116, 46, 0.12);
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.2rem;
+}
+
+/* ============================================================
+   Tactile Carved Walnut & Brass Shelf Ledge on Desert Sand
+   ============================================================ */
+.walnut-ledge {
+  position: relative;
+  height: 18px;
+  border-radius: 3px 3px 5px 5px;
+  background:
+    linear-gradient(
+      180deg,
+      #704e34 0%,
+      #593c26 24%,
+      #422b1a 70%,
+      #2f1e12 100%
+    );
+  box-shadow:
+    0 12px 22px -6px rgba(56, 36, 18, 0.38),
+    0 4px 8px -2px rgba(56, 36, 18, 0.26),
+    inset 0 1px 0 rgba(247, 224, 182, 0.28),
+    inset 0 -1px 0 rgba(24, 14, 8, 0.55);
+}
+
+.walnut-ledge::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  top: 5px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(219, 182, 108, 0.55) 15%,
+    rgba(232, 198, 126, 0.72) 50%,
+    rgba(219, 182, 108, 0.55) 85%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+/* Minimalist L-shaped brushed brass bookend holding each shelf's volumes */
+.brass-bookend {
+  position: relative;
+  width: 6px;
+  height: 112px;
+  margin-left: 4px;
+  border-radius: 2px 2px 0 0;
+  background: linear-gradient(
+    180deg,
+    #d4b068 0%,
+    #a98037 50%,
+    #7f5c20 100%
+  );
+  box-shadow:
+    inset 1px 0 1px rgba(255, 245, 220, 0.45),
+    2px 2px 6px rgba(56, 36, 18, 0.25);
+  flex-shrink: 0;
+}
+
+.brass-bookend::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 34px;
+  height: 4px;
+  border-radius: 0 2px 0 0;
+  background: linear-gradient(90deg, #9e742e 0%, #c8a256 60%, #8b6525 100%);
+  box-shadow: 0 1px 3px rgba(56, 36, 18, 0.28);
+}
+
+/* ============================================================
+   Vertical Book Spines
+   ============================================================ */
+.spine-slot {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  perspective: 650px;
+}
+
+.book-spine {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 4px 10px;
+  border-radius: 3px 3px 1px 1px;
+  background-color: var(--spine-bg);
+  color: var(--spine-fg);
+  cursor: pointer;
+  transform-origin: bottom center;
+  transition:
+    transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 260ms ease,
+    filter 260ms ease;
+  box-shadow:
+    inset 4px 0 6px -2px rgba(255, 255, 255, 0.2),
+    inset -5px 0 8px -2px rgba(0, 0, 0, 0.36),
+    inset 0 2px 3px rgba(255, 255, 255, 0.12),
+    inset 0 -3px 5px rgba(0, 0, 0, 0.28),
+    0 0 0 1px rgba(42, 28, 16, 0.16),
+    3px 2px 9px rgba(56, 38, 20, 0.24);
+  user-select: none;
+  outline: none;
+}
+
+/* Subtle cloth weave overlay */
+.book-spine[data-style="cloth"]::before,
+.book-spine[data-style="gilt"]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0.18;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.08) 0px,
+      rgba(255, 255, 255, 0.08) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.09) 0px,
+      rgba(0, 0, 0, 0.09) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+}
+
+/* Glossy/modernist sheen */
+.book-spine[data-style="modernist"]::before,
+.book-spine[data-style="paperback"]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.14) 0%,
+    rgba(255, 255, 255, 0.03) 26%,
+    transparent 55%,
+    rgba(0, 0, 0, 0.22) 100%
+  );
+}
+
+/* Spine joint hinge grooves */
+.book-spine::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  bottom: 2px;
+  left: 4px;
+  right: 4px;
+  border-left: 1px solid rgba(0, 0, 0, 0.18);
+  border-right: 1px solid rgba(255, 255, 255, 0.09);
+  pointer-events: none;
+}
+
+/* Spine dimensions */
+.book-spine[data-height="tall"] {
+  height: 274px;
+}
+.book-spine[data-height="medium"] {
+  height: 252px;
+}
+.book-spine[data-height="compact"] {
+  height: 230px;
+}
+
+.book-spine[data-width="thick"] {
+  width: 64px;
+}
+.book-spine[data-width="standard"] {
+  width: 56px;
+}
+.book-spine[data-width="thin"] {
+  width: 48px;
+}
+
+@media (min-width: 768px) {
+  .book-spine[data-height="tall"] {
+    height: 294px;
+  }
+  .book-spine[data-height="medium"] {
+    height: 270px;
+  }
+  .book-spine[data-height="compact"] {
+    height: 246px;
+  }
+  .book-spine[data-width="thick"] {
+    width: 68px;
+  }
+  .book-spine[data-width="standard"] {
+    width: 60px;
+  }
+  .book-spine[data-width="thin"] {
+    width: 52px;
+  }
+}
+
+/* Vertical title container & full-title wrapping (1–2 lines, never truncated) */
+.spine-title-wrap {
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 6px;
+  position: relative;
+  z-index: 1;
+}
+
+.spine-title {
+  display: block;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 0.94rem;
+  line-height: 1.16;
+  letter-spacing: 0.02em;
+  text-align: center;
+  max-height: 100%;
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: break-word;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.18);
+}
+
+.book-spine[data-long-title="true"] .spine-title {
+  font-size: 0.84rem;
+  line-height: 1.14;
+  letter-spacing: 0.015em;
+}
+
+.book-spine[data-style="modernist"] .spine-title {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 0.74rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+/* Hover lift & subtle tilt */
+.book-spine:hover,
+.book-spine:focus-visible {
+  transform: translateY(-10px) rotateX(4deg);
+  box-shadow:
+    inset 4px 0 6px -2px rgba(255, 255, 255, 0.24),
+    inset -5px 0 8px -2px rgba(0, 0, 0, 0.4),
+    0 16px 24px -6px rgba(48, 32, 16, 0.42),
+    0 0 0 1.5px rgba(158, 116, 46, 0.75);
+  z-index: 15;
+}
+
+/* Active (selected) book spine */
+.book-spine[aria-expanded="true"] {
+  transform: translateY(-16px) scale(1.02);
+  box-shadow:
+    inset 4px 0 7px -2px rgba(255, 255, 255, 0.26),
+    inset -5px 0 8px -2px rgba(0, 0, 0, 0.42),
+    0 20px 30px -6px rgba(48, 32, 16, 0.48),
+    0 0 0 2px #9e742e,
+    0 0 18px rgba(158, 116, 46, 0.32);
+  z-index: 20;
+}
+
+/* Dimmed when excluded by search/theme/tag filter */
+.book-spine[data-dimmed="true"] {
+  opacity: 0.26;
+  filter: saturate(0.22) contrast(0.85);
+}
+.book-spine[data-dimmed="true"]:hover {
+  opacity: 0.78;
+  filter: saturate(0.75);
+}
+
+/* Highlighted via active tag match */
+.book-spine[data-tag-match="true"] {
+  box-shadow:
+    inset 4px 0 6px -2px rgba(255, 255, 255, 0.22),
+    inset -5px 0 8px -2px rgba(0, 0, 0, 0.38),
+    0 0 0 2px #9e742e,
+    0 10px 20px -4px rgba(122, 87, 28, 0.36);
+}
+
+/* Global viewport-clamped hover tooltip (never clipped by shelves or edges) */
+.floating-spine-tooltip {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 150ms ease, transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  width: max-content;
+  max-width: min(260px, calc(100vw - 24px));
+}
+
+.floating-spine-tooltip[data-visible="true"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Active brass shelf indicator below selected spine */
+.active-brass-marker {
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%) scaleX(0);
+  width: 28px;
+  height: 3px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, transparent, #e3c178, transparent);
+  box-shadow: 0 0 10px rgba(227, 193, 120, 0.9);
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1), opacity 240ms ease;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 25;
+}
+
+.spine-slot[data-active="true"] .active-brass-marker {
+  transform: translateX(-50%) scaleX(1);
+  opacity: 1;
+}

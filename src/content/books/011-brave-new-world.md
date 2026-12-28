@@ -1,0 +1,55 @@
+---
+id: "011"
+title: "Brave New World"
+author: "Aldous Huxley (1894–1963)"
+year: "1972"
+spineYear: "1972"
+editionDetails: "Penguin Modern Classics paperback; 1972 reprint (first Penguin edition 1955; first published with foreword 1950; original edition 1932 by Chatto & Windus)."
+publisher: "Penguin Books Ltd, Harmondsworth / Ringwood, Australia"
+theme: "Literature & Fiction"
+standout: "A landmark dystopian novel with Fernand Léger’s machine-inspired modernist cover art."
+shortDescription: "A 1972 Penguin Modern Classics paperback of Aldous Huxley’s landmark dystopian novel, originally published in 1932. Its distinctive cover reproduces a detail of Fernand Léger’s 1924 painting Élément mécanique, a fitting visual expression of Huxley’s themes of social engineering, technology and conformity."
+tags:
+  - "Aldous Huxley"
+  - "Brave New World"
+  - "dystopia"
+  - "science fiction"
+  - "Penguin Modern Classics"
+  - "1970s"
+  - "Fernand Léger"
+  - "modernist art"
+  - "graphic design"
+  - "technology and society"
+spineColor: "#1c1c1e"
+spineTextColor: "#f3eee4"
+spineHeight: "compact"
+spineWidth: "thin"
+spineStyle: "modernist"
+images:
+  - src: "/images/books/011/cover.webp"
+    caption: "Penguin Modern Classics front cover pairing bold white typography on black with a detail from Fernand Léger’s Élément mécanique (1924)."
+  - src: "/images/books/011/copyright.webp"
+    caption: "Copyright and printing-history page tracing the 1932 original edition, 1955 Penguin debut, and reprints through 1972 in Monotype Fournier."
+  - src: "/images/books/011/bio-marks.webp"
+    caption: "Preliminary author biography page showing crossed-out handwriting, apparent initials, and the number 38 (unidentified)."
+  - src: "/images/books/011/spine-back.webp"
+    caption: "Vintage Penguin Modern Classics spine and back cover."
+notableFeatures:
+  - "Modernist cover art: Reproduces a detail from Fernand Léger’s oil painting Élément mécanique (Mechanical Element, 1924; Musée National d’Art Moderne, Centre Pompidou, Paris), merging mechanical and human forms against a red ground—an apt mirror of Huxley’s engineered society (artwork used across multiple Penguin printings)."
+  - "Classic Penguin design and typography: Set in Monotype Fournier and printed in Great Britain by Cox & Wyman Ltd (London, Reading and Fakenham), with bold white title lettering on a black upper field."
+  - "Detailed printing history: Copyright page traces the 1932 Chatto & Windus original, the 1950 foreword edition, the 1955 Penguin debut, and reprints running through 1972."
+  - "Unidentified ownership marks: Preliminary biography leaf carries crossed-out handwriting, apparent initials, and the number 38 (writer and date unknown; not an author signature)."
+externalReferences:
+  - label: "Penguin Books — Brave New World overview"
+    url: "https://www.penguin.co.uk/books/357838/brave-new-world-by-huxley-aldous/9781407021010"
+  - label: "Penguin Books cover archive (1976 example with same artwork)"
+    url: "https://www.flickr.com/photos/penguinbooks/5248506807"
+  - label: "The Art of Penguin Science Fiction (cover design & attribution)"
+    url: "https://www.penguinsciencefiction.org/09.html"
+  - label: "Centre Pompidou — Fernand Léger, Élément mécanique (1924)"
+    url: "https://www.centrepompidou.fr/en/ressources/oeuvre/c7rexE"
+---
+
+Aldous Huxley’s foundational 1932 dystopian novel envisions a future World State engineered for stability through artificial reproduction, strict social stratification, psychological conditioning and manufactured pleasure—asking whether individuality, freedom and truth are too high a price to pay for comfort and order.
+
+Collectible for its literary enduring power and iconic Penguin Modern Classics graphic design rather than rarity, this 1972 reading copy pairs Huxley’s warning about a mechanised humanity with Fernand Léger’s striking 1924 visual language of machines.

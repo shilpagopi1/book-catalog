@@ -1,0 +1,56 @@
+---
+id: "007"
+title: "The Wonderful Wizard of Oz"
+author: "L. Frank Baum (illus. W. W. Denslow)"
+year: "1992"
+spineYear: "1992"
+editionDetails: "Everyman's Library Children's Classics (introduced 1992); ninth US printing explicitly stated on copyright page (actual printing year unstated; not a first edition). Original edition 1900 by George M. Hill Co."
+publisher: "Alfred A. Knopf, New York / Everyman's Library, London"
+theme: "Children's & Illustrated"
+standout: "A charming modern edition preserving Denslow’s original illustrations."
+shortDescription: "A decorative Everyman's Library Children's Classics edition of L. Frank Baum's 1900 American fairy tale, first issued in the series in 1992. With its vivid red cloth binding, colour cover illustration, original W. W. Denslow artwork and ribbon marker, this later ninth printing celebrates the enduring charm of Dorothy's adventures in Oz."
+tags:
+  - "children's literature"
+  - "fantasy"
+  - "L. Frank Baum"
+  - "W. W. Denslow"
+  - "Everyman's Library"
+  - "illustrated classics"
+  - "decorative bindings"
+  - "American literature"
+spineColor: "#9e2020"
+spineTextColor: "#ecd082"
+spineHeight: "medium"
+spineWidth: "standard"
+spineStyle: "gilt"
+images:
+  - src: "/images/books/007/01-cover.webp"
+    caption: "Red textured cloth cover with gilt lettering, horizontal rules, and central colour illustration of winged monkeys."
+  - src: "/images/books/007/02-copyright-intro.webp"
+    caption: "Copyright page (ninth US printing) opposite Baum’s original April 1900 Chicago introduction."
+  - src: "/images/books/007/03-contents.webp"
+    caption: "Twenty-four-chapter contents list for Dorothy’s journey to the Emerald City."
+  - src: "/images/books/007/04-illustration-1.webp"
+    caption: "Original monochrome W. W. Denslow story illustration inside the Everyman’s Library edition."
+  - src: "/images/books/007/05-illustration-ribbon.webp"
+    caption: "Monochrome W. W. Denslow illustration with the bound-in red ribbon marker."
+notableFeatures:
+  - "Decorative cloth binding: Vivid red textured cloth hardback with gilt lettering, horizontal rules, a central inset colour illustration of winged monkeys, and a red ribbon marker."
+  - "Original W. W. Denslow artwork: Reproduces Denslow’s story illustrations in monochrome throughout the interior, including the stork carrying the Scarecrow and the tinsmiths repairing the Tin Woodman."
+  - "Book design and production: Designed by Barbara de Wilde and Carol Devine Carson; printed and bound by GGP Media GmbH in Pößneck, Germany."
+  - "Endpaper credits: Copyright page notes five Ernest H. Shepard illustrations from Kenneth Grahame’s Dream Days and one by S. C. Hulme Beaman for the endpapers (distinct from Denslow’s story illustrations)."
+  - "ISBNs: 978-0-679-41794-1 (US) and 978-1-85715-903-5 (UK, Everyman’s Library, 50 Albemarle Street, London W1S 4BD)."
+externalReferences:
+  - label: "Penguin Random House (US edition, matching ISBN)"
+    url: "https://www.penguinrandomhouse.com/books/646622/the-wonderful-wizard-of-oz-by-l-frank-baum-illustrated-by-w-w-denslow-introduction-by-frank-l-baum/"
+  - label: "Penguin UK (UK edition, matching ISBN)"
+    url: "https://www.penguin.co.uk/books/373222/the-wonderful-wizard-of-oz-by-baumfrank/9781857159035"
+  - label: "Morgan Library & Museum (1900 first edition)"
+    url: "https://www.themorgan.org/printed-books/203457"
+  - label: "Library of Congress (digitised 1900 first edition)"
+    url: "https://www.loc.gov/resource/rbc0001.2006gen32405/?sp=1&st=gallery"
+---
+
+Dorothy and her dog Toto are swept by a Kansas cyclone to the magical land of Oz, where she befriends the Scarecrow, the Tin Woodman and the Cowardly Lion on the road to the Emerald City. In his original introduction dated Chicago, April 1900, L. Frank Baum sets out his aim to write a modernised American fairy tale devoted to wonder and joy.
+
+While Baum’s landmark 1900 first edition is preserved in institutions such as the Library of Congress and the Morgan Library, this modern Everyman’s Library Children’s Classics edition stands out for its tactile cloth production, silk ribbon marker and faithful preservation of W. W. Denslow’s original illustrations.

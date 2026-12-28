@@ -1,0 +1,97 @@
+---
+interface Props {
+  themes: readonly string[];
+}
+
+const { themes } = Astro.props;
+---
+
+<header class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-6 sm:pt-14 sm:pb-8">
+  <div class="pb-6 border-b border-ink/12">
+    <p class="text-[11px] uppercase tracking-[0.26em] text-brass-deep font-semibold mb-2">
+      Private Library Catalogue
+    </p>
+    <h1 class="font-serif text-4xl sm:text-5xl font-semibold tracking-tight text-ink leading-[1.06]">
+      The Collector’s Shelf
+    </h1>
+  </div>
+
+  <!-- Compact Search & Theme Filter Bar -->
+  <div class="mt-5 flex flex-col lg:flex-row lg:items-center gap-3.5 justify-between">
+    <!-- Search Input -->
+    <div class="relative w-full lg:w-72 shrink-0">
+      <svg
+        class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-ink-soft"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+        stroke-width="1.75"
+        aria-hidden="true"
+      >
+        <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" />
+      </svg>
+      <input
+        id="catalog-search"
+        type="search"
+        placeholder="Filter title, author, publisher, tag…"
+        autocomplete="off"
+        aria-label="Filter books in catalogue"
+        class="w-full pl-9 pr-8 py-2 text-xs sm:text-[13px] bg-desert-elevated/90 text-ink placeholder:text-ink-soft border border-ink/15 rounded-md focus:outline-none focus:border-brass focus:ring-1 focus:ring-brass/40 transition shadow-[0_1px_2px_rgba(56,36,18,0.05)]"
+      />
+      <button
+        id="catalog-search-clear"
+        type="button"
+        aria-label="Clear search"
+        class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-ink-soft hover:text-ink transition p-0.5 cursor-pointer"
+      >
+        <svg class="w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <path d="M6.28 5.22a.75.75 0 0 0-1.06 1.06L8.94 10l-3.72 3.72a.75.75 0 1 0 1.06 1.06L10 11.06l3.72 3.72a.75.75 0 1 0 1.06-1.06L11.06 10l3.72-3.72a.75.75 0 0 0-1.06-1.06L10 8.94 6.28 5.22Z" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Theme Pills & Active Tag Chip -->
+    <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Filter by shelf theme">
+      <button
+        type="button"
+        data-theme-filter="all"
+        aria-pressed="true"
+        class="theme-pill px-2.5 py-1.5 rounded text-xs font-medium transition cursor-pointer border bg-brass/18 text-brass-deep border-brass/55"
+      >
+        All Shelves
+      </button>
+      {
+        themes.map((theme) => (
+          <button
+            type="button"
+            data-theme-filter={theme}
+            aria-pressed="false"
+            class="theme-pill px-2.5 py-1.5 rounded text-xs font-medium transition cursor-pointer border bg-desert-card/80 text-ink-muted border-ink/12 hover:border-brass/50 hover:text-ink"
+          >
+            {theme}
+          </button>
+        ))
+      }
+
+      <!-- Active Tag Filter Chip (shown when user clicks a tag inside a book panel) -->
+      <button
+        id="active-tag-chip"
+        type="button"
+        class="hidden items-center gap-1.5 px-2.5 py-1.5 rounded text-xs font-medium bg-brass/20 text-brass-deep border border-brass/60 hover:bg-brass/30 transition cursor-pointer"
+        title="Click to clear tag filter"
+      >
+        <span class="text-[10px] uppercase tracking-wider text-brass-deep/80">Tag:</span>
+        <span id="active-tag-label"></span>
+        <span aria-hidden="true" class="ml-0.5 text-brass-deep">&times;</span>
+      </button>
+
+      <button
+        id="reset-filters-btn"
+        type="button"
+        class="hidden px-2 py-1.5 text-xs text-ink-soft hover:text-ink underline underline-offset-4 transition cursor-pointer"
+      >
+        Reset
+      </button>
+    </div>
+  </div>
+</header>

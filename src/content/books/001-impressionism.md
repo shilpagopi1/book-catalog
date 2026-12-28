@@ -1,0 +1,55 @@
+---
+id: "001"
+title: "Impressionism"
+author: "Jacques Lassaigne (trans. Paul Eve)"
+year: "1969"
+spineYear: "1969"
+editionDetails: "English translation; Edito-Service S.A. 1969 copyright (orig. Éditions Rencontre, Lausanne, 1966). Exact printing year and first-printing status not established."
+publisher: "Heron Books, London (History of Art series)"
+theme: "Art & Classics"
+standout: "A beautifully illustrated example of late-1960s art publishing."
+shortDescription: "A 1969-dated English edition of Jacques Lassaigne’s illustrated study of Impressionism, published under the Heron Books imprint. With colour reproductions of Renoir, Manet and Monet, it combines art history and documentary reference material in a decorative hardback."
+tags:
+  - "Impressionism"
+  - "French painting"
+  - "nineteenth-century art"
+  - "illustrated books"
+  - "Heron Books"
+  - "History of Art"
+  - "1960s"
+spineColor: "#5b1f29"
+spineTextColor: "#e2c078"
+spineHeight: "tall"
+spineWidth: "thick"
+spineStyle: "gilt"
+images:
+  - src: "/images/books/001/01-cover.webp"
+    caption: "Front cover reproducing a detail from Auguste Renoir’s Le Moulin de la Galette (1876) with burgundy textured spine and gilt border."
+  - src: "/images/books/001/02-series-credits.webp"
+    caption: "Inside cover listing the 27 volumes in the History of Art series and frontispiece artwork credits."
+  - src: "/images/books/001/03-title-page.webp"
+    caption: "Title page featuring Édouard Manet’s The Balcony (1868–69) and the Heron Books London imprint."
+  - src: "/images/books/001/04-edition-credits.webp"
+    caption: "Edition and production credits naming translator Paul Eve, series editor Claude Schaeffner, and artistic adviser Jean-Clarence Lambert."
+  - src: "/images/books/001/05-contents.webp"
+    caption: "Contents overview showing the historical narrative, chronology, museum references, and dictionary of artists."
+  - src: "/images/books/001/06-plate-1.webp"
+    caption: "Colour plate featuring Auguste Renoir’s Torso of a Woman in the Sun (c. 1875–76)."
+  - src: "/images/books/001/07-plate-2.webp"
+    caption: "Colour plate reproducing Claude Monet’s Woman with Umbrella on the Right (1886)."
+  - src: "/images/books/001/08-plate-3.webp"
+    caption: "Colour reproduction plates from Jacques Lassaigne’s survey of Impressionism."
+notableFeatures:
+  - "Cover artwork: Detail from Auguste Renoir’s Le Moulin de la Galette (1876)."
+  - "Title page artwork: Édouard Manet’s The Balcony (1868–69)."
+  - "Selected colour plates include Renoir’s Torso of a Woman in the Sun (c. 1875–76) and Claude Monet’s Woman with Umbrella on the Right (1886)."
+  - "Inside cover lists 27 volumes in the History of Art series, situating this book within a broader survey of world art history."
+  - "Production credits list Claude Schaeffner as series and photo editor, Jean-Clarence Lambert as artistic adviser, and Martine Caputo as assistant."
+externalReferences:
+  - label: "AbeBooks matching 1969 Heron Books listing (bibliographic reference)"
+    url: "https://www.abebooks.co.uk/Impressionism-Lassaigne-Jacques-Heron-Books/13742934449/bd#bibliographic-details"
+---
+
+An illustrated survey of Impressionism by French art critic Jacques Lassaigne, translated from the French by Paul Eve. The volume pairs an account of the movement with documentary evidence, a chronology, museum and exhibition references, a dictionary of artists with black-and-white illustrations, and a bibliography alongside large colour reproductions.
+
+Originally copyrighted by Éditions Rencontre in Lausanne in 1966 and issued in English under Edito-Service S.A. (Geneva, 1969) with the Heron Books London imprint, the book exemplifies late-1960s decorative art reference publishing. Its burgundy textured spine with gilt emblem and border complements the rich visual plates inside.

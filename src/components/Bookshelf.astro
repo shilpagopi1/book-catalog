@@ -1,0 +1,158 @@
+---
+export interface ShelfBook {
+  id: string;
+  title: string;
+  subtitle?: string;
+  author: string;
+  year: string;
+  spineYear: string;
+  theme: string;
+  spineColor: string;
+  spineTextColor: string;
+  spineHeight: 'tall' | 'medium' | 'compact';
+  spineWidth: 'thin' | 'standard' | 'thick';
+  spineStyle: 'cloth' | 'gilt' | 'paperback' | 'modernist';
+  tags: string[];
+  hasRealScans: boolean;
+}
+
+interface Shelf {
+  theme: string;
+  books: ShelfBook[];
+}
+
+interface Props {
+  shelves: Shelf[];
+}
+
+const { shelves } = Astro.props;
+---
+
+<section
+  id="interactive-bookshelf"
+  class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-16"
+  aria-label="Interactive bookshelf"
+>
+  <!-- Subtle Prompt Above Bookcase -->
+  <div id="shelf-intro-hint" class="flex items-center mb-4 text-xs text-ink-soft">
+    <p class="flex items-center gap-2">
+      <span class="inline-block w-4 h-px bg-brass/70" aria-hidden="true"></span>
+      <span>Select any spine on the shelf to inspect its archival record and scans.</span>
+    </p>
+  </div>
+
+  <!-- One Dedicated Carved Walnut Shelf per Theme -->
+  <div class="space-y-8 sm:space-y-10">
+    {
+      shelves.map((shelf) => (
+        <div class="shelf-tier" data-shelf-theme={shelf.theme}>
+          <!-- Book detail panel dynamically mounts directly above this shelf when one of its volumes is selected -->
+          <div class="shelf-panel-mount" data-shelf-panel-mount={shelf.theme}></div>
+
+          <!-- Smooth horizontal scroll on mobile; clean full-width shelf on desktop -->
+          <div class="overflow-x-auto lg:overflow-x-visible shelf-scroll pt-8 sm:pt-10 pb-2 -mx-4 px-4 sm:mx-0 sm:px-0">
+            <div class="w-max min-w-full lg:w-full">
+              <!-- Spines Resting on the Shelf with Minimalist Brass Bookend -->
+              <div class="flex items-end gap-[6px] sm:gap-[8px] px-4 sm:px-7">
+                {shelf.books.map((book) => (
+                  <div
+                    class="spine-slot"
+                    data-spine-slot={book.id}
+                    data-active="false"
+                  >
+                    <!-- Vertical Book Spine Button -->
+                    <button
+                      type="button"
+                      class="book-spine"
+                      data-book-id={book.id}
+                      data-theme={book.theme}
+                      data-height={book.spineHeight}
+                      data-width={book.spineWidth}
+                      data-style={book.spineStyle}
+                      data-long-title={book.title.length > 22 ? 'true' : 'false'}
+                      data-dimmed="false"
+                      data-tag-match="false"
+                      aria-expanded="false"
+                      aria-controls="book-panel-shell"
+                      aria-label={`Open ${book.title} (${book.year})`}
+                      style={`--spine-bg: ${book.spineColor}; --spine-fg: ${book.spineTextColor};`}
+                    >
+                      {/* Top decorative gilt rule / headband */}
+                      <div class="relative z-10 w-full flex flex-col items-center gap-1 pt-0.5 shrink-0">
+                        {book.spineStyle === 'gilt' ? (
+                          <>
+                            <span class="w-[72%] h-[1.5px] bg-current opacity-55"></span>
+                            <span class="w-[72%] h-[0.75px] bg-current opacity-35"></span>
+                          </>
+                        ) : book.spineStyle === 'cloth' ? (
+                          <span class="w-[65%] h-[1px] bg-current opacity-35"></span>
+                        ) : (
+                          <span class="w-[46%] h-[2px] bg-current opacity-25 rounded-full"></span>
+                        )}
+                      </div>
+
+                      {/* Full Vertical Title (wraps cleanly onto 2 lines when needed) */}
+                      <div class="spine-title-wrap">
+                        <span class="spine-title">{book.title}</span>
+                      </div>
+
+                      {/* Foot Year */}
+                      <div class="relative z-10 w-full flex flex-col items-center gap-1 pb-0.5 shrink-0">
+                        <span class="text-[8.5px] font-sans tracking-[0.06em] opacity-80 tabular-nums">
+                          {book.spineYear}
+                        </span>
+                        {book.spineStyle === 'gilt' && (
+                          <span class="w-[72%] h-[1px] bg-current opacity-45"></span>
+                        )}
+                      </div>
+                    </button>
+
+                    {/* Brass indicator on shelf edge when active */}
+                    <span class="active-brass-marker" aria-hidden="true"></span>
+                  </div>
+                ))}
+
+                <!-- Subtle Minimalist Brushed Brass Bookend -->
+                <div class="brass-bookend" aria-hidden="true"></div>
+              </div>
+
+              <!-- Carved Walnut & Brass Shelf Ledge -->
+              <div class="walnut-ledge w-full"></div>
+
+              <!-- Engraved Shelf Section Label Directly Beneath Ledge -->
+              <div
+                class="flex items-center justify-between gap-4 px-4 sm:px-7 pt-3"
+                data-shelf-label={shelf.theme}
+              >
+                <div class="flex items-center gap-2.5">
+                  <span class="inline-block w-3 h-px bg-brass/70" aria-hidden="true"></span>
+                  <h2 class="text-[11px] sm:text-xs uppercase tracking-[0.22em] text-ink font-semibold whitespace-nowrap">
+                    {shelf.theme}
+                  </h2>
+                </div>
+                <span class="text-[10.5px] uppercase tracking-[0.16em] text-ink-soft tabular-nums whitespace-nowrap">
+                  {shelf.books.length} {shelf.books.length === 1 ? 'Volume' : 'Volumes'}
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      ))
+    }
+  </div>
+
+  <!-- Empty Filter Notice (non-blocking, since dimmed spines stay clickable) -->
+  <div
+    id="filter-empty-note"
+    class="hidden mt-8 text-center py-4 px-5 rounded-md bg-desert-card/85 border border-ink/12 text-xs text-ink-muted"
+  >
+    No volumes match the current filter. All dimmed spines remain clickable, or you can
+    <button
+      id="empty-reset-btn"
+      type="button"
+      class="text-brass-deep font-medium underline underline-offset-4 hover:text-ink cursor-pointer ml-1"
+    >
+      clear filters
+    </button>.
+  </div>
+</section>

@@ -1,0 +1,56 @@
+---
+id: "003"
+title: "The Children of Sánchez"
+subtitle: "Autobiography of a Mexican Family"
+author: "Oscar Lewis"
+year: "1962"
+spineYear: "1962"
+editionDetails: "Apparent first British edition ('First published 1962 by Martin Secker & Warburg Ltd', no later impression stated). Original US edition by Random House, 1961."
+publisher: "Martin Secker & Warburg Ltd, London"
+theme: "Science & Philosophy"
+standout: "Influential ethnography with a detailed family genealogy and ownership mark."
+shortDescription: "An early British edition of Oscar Lewis’s influential 1961 ethnography, published in London in 1962. Through the voices of a Mexican family, it explores urban poverty and intimate family life in mid-twentieth-century Mexico City. This copy retains its distinctive cloth binding, a detailed family genealogy and a handwritten ownership mark."
+tags:
+  - "anthropology"
+  - "ethnography"
+  - "oral history"
+  - "Mexico City"
+  - "urban poverty"
+  - "social history"
+  - "Secker & Warburg"
+  - "1960s"
+  - "first British edition"
+spineColor: "#7e4f3e"
+spineTextColor: "#d9b45a"
+spineHeight: "tall"
+spineWidth: "thick"
+spineStyle: "cloth"
+images:
+  - src: "/images/books/003/01-spine.webp"
+    caption: "Reddish-brown woven cloth spine with gold-coloured title and author lettering and pale decorative rules and Secker & Warburg imprint."
+  - src: "/images/books/003/02-title-page.webp"
+    caption: "Title page spread with Books by Oscar Lewis facing list and an undeciphered handwritten ownership name and possible '1998' date at top right."
+  - src: "/images/books/003/03-copyright-dedication.webp"
+    caption: "Copyright page confirming 1962 Martin Secker & Warburg publication (printed by D. R. Hillman & Sons Ltd, Frome) opposite Lewis’s dedication to the anonymous Sánchez family."
+  - src: "/images/books/003/04-contents.webp"
+    caption: "Acknowledgments and Contents showing the framing Prologue and Epilogue by Jesús Sánchez around Parts I–III."
+  - src: "/images/books/003/05-genealogy.webp"
+    caption: "Two-page anthropological kinship genealogy diagram mapping marriages, descent, and households of the Sánchez family."
+notableFeatures:
+  - "Dedication: Lewis dedicates the book 'with profound affection and gratitude to the Sánchez family, whose identity must remain anonymous'."
+  - "Narrative structure: A prologue and epilogue voiced by father Jesús Sánchez frame three parts presenting the first-person accounts of his children Manuel, Roberto, Consuelo and Marta."
+  - "Anthropological family tree: Two-page kinship genealogy chart using conventional ethnographic symbols for marriage bonds, descent, order of marriage, and relationships across households."
+  - "Provenance mark: Handwritten ownership name and a date that appears to read 1998 at the top of the title page (identity and date not conclusively deciphered; not an author signature)."
+  - "Printed in England by D. R. Hillman & Sons Ltd, Frome, for Martin Secker & Warburg Ltd, 14 Carlisle Street, London W.1."
+externalReferences:
+  - label: "Google Books (Random House 1961 original edition)"
+    url: "https://books.google.com/books/about/The_Children_of_S%C3%A1nchez_Autobiography_o.html?id=6V9qAAAAMAAJ"
+  - label: "Oxford Research Encyclopedia of Latin American History (Joshua K. Salyers, 2017)"
+    url: "https://doi.org/10.1093/acrefore/9780199366439.013.478"
+  - label: "The Expansion of Sociology in Mexico (1959–1980) (Springer)"
+    url: "https://link.springer.com/chapter/10.1007/978-3-031-42089-4_4"
+---
+
+An ethnographic account of a family living in the low-income neighbourhood of Tepito in Mexico City. Drawing on recorded personal narratives, anthropologist Oscar Lewis examines urban poverty, family ties and the daily pressures of mid-century city life through the voices of Jesús Sánchez and four of his children: Manuel, Roberto, Consuelo and Marta.
+
+The book stands as a landmark of twentieth-century oral-history ethnography and became closely associated with Lewis’s influential—and widely debated—concept of the *culture of poverty*. Its candid portrayal of marginalised urban life challenged official narratives of Mexican modernisation, sparking public controversy and calls for censorship upon publication.

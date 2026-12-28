@@ -1,0 +1,39 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'The Private Shelf — Collected Books Catalogue',
+  description = 'An archival online catalogue of twelve collected volumes spanning Victorian bibliophilia, wartime provenance, modern science, art history, and classic literature.',
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23efe5d2'/%3E%3Crect x='7' y='5' width='5' height='22' rx='1' fill='%235b1f29' stroke='%239e742e' stroke-width='0.8'/%3E%3Crect x='13.5' y='7' width='5' height='20' rx='1' fill='%231e3a5f' stroke='%239e742e' stroke-width='0.8'/%3E%3Crect x='20' y='6' width='5' height='21' rx='1' fill='%237e4f3e' stroke='%239e742e' stroke-width='0.8'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body class="antialiased selection:bg-brass/25 selection:text-ink">
+    <div class="relative z-10 min-h-screen flex flex-col">
+      <slot />
+    </div>
+  </body>
+</html>

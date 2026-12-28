@@ -1,0 +1,57 @@
+---
+id: "012"
+title: "Men Without Women"
+author: "Ernest Hemingway (1899–1961)"
+year: "1977"
+spineYear: "1977"
+editionDetails: "Later Grafton/HarperCollins reprint of the 1977 paperback edition (copyright lists nine reprintings; UK HarperCollins imprint dates from 1990, placing this copy likely in the early 1990s; exact year and impression unconfirmed)."
+publisher: "Grafton (HarperCollins Publishers), London"
+theme: "Literature & Fiction"
+standout: "Hemingway’s understated prose paired with an apparently George Bellows boxing painting."
+shortDescription: "A Grafton/HarperCollins paperback reprint of Ernest Hemingway’s celebrated 1927 short-story collection, likely printed in the early 1990s from the 1977 edition. Its cover appears to reproduce George Bellows’s Dempsey and Firpo (1924), an apt companion to the prizefighting story Fifty Grand."
+tags:
+  - "Ernest Hemingway"
+  - "American literature"
+  - "short stories"
+  - "modernism"
+  - "Nobel Prize in Literature"
+  - "Grafton"
+  - "HarperCollins"
+  - "George Bellows"
+  - "boxing"
+  - "cover art"
+spineColor: "#161618"
+spineTextColor: "#ffffff"
+spineHeight: "compact"
+spineWidth: "thin"
+spineStyle: "modernist"
+images:
+  - src: "/images/books/012/cover.webp"
+    caption: "Glossy black paperback front cover with oversized vertical white HEMINGWAY lettering and a boxing painting visually matching George Bellows’s Dempsey and Firpo (1924)."
+  - src: "/images/books/012/copyright-dedication.webp"
+    caption: "Publication history (Grafton 1977 edition, HarperCollins Manufacturing Glasgow, ISBN 0-586-04472-8) and printed dedication 'To Evan Shipman'."
+  - src: "/images/books/012/spine-back.webp"
+    caption: "Spine and back cover of the Grafton/HarperCollins paperback."
+notableFeatures:
+  - "Cover artwork match: Visually matches George Bellows’s Dempsey and Firpo (1924; Whitney Museum of American Art, New York), depicting the 1923 heavyweight bout—an especially fitting visual companion to Hemingway’s boxing story 'Fifty Grand' (attribution based on visual match; back-cover credit uninspected)."
+  - "Printed dedication: Bears the published dedication 'To Evan Shipman', the writer, poet and horse-racing authority who befriended Hemingway in Paris (part of the printed text, not a personal inscription)."
+  - "Production and dating clue: Set in Garamond and printed in Great Britain by HarperCollins Manufacturing, Glasgow (ISBN 0-586-04472-8). Although bibliographic listings for this ISBN cite 1977, the HarperCollins UK name dates from 1990, placing this copy in the early 1990s or later."
+  - "Fourteen spare modernist stories: Includes 'Hills Like White Elephants', 'The Killers', 'In Another Country' and 'Fifty Grand'."
+externalReferences:
+  - label: "Morgan Library & Museum (1927 first edition, second printing)"
+    url: "https://www.themorgan.org/printed-books/91750"
+  - label: "Open British National Bibliography (1977 ISBN record)"
+    url: "https://obnb.uk/p10705341-men-without-women"
+  - label: "Companies House (HarperCollins Publishers UK 1990 name change)"
+    url: "https://find-and-update.company-information.service.gov.uk/company/SC027389/filing-history/NjI0MjUwMTFhZGlxemtjeA/document#page=4"
+  - label: "Simon & Schuster (collection overview)"
+    url: "https://www.simonandschuster.com/books/Men-Without-Women/Ernest-Hemingway/9780684825861"
+  - label: "Whitney Museum of American Art — George Bellows, Dempsey and Firpo (1924)"
+    url: "https://whitney.org/collection/works/214"
+  - label: "Poe Studies Association Newsletter (1981; Hemingway & Evan Shipman)"
+    url: "https://static1.squarespace.com/static/58484cae440243698142568a/t/5852ac6a8419c28755b1dd5d/1481813099312/PSANspring1981.pdf#page=4"
+---
+
+Ernest Hemingway’s second short-story collection—originally published in 1927 by Charles Scribner’s Sons (and in Britain by Jonathan Cape in 1928)—gathers fourteen spare, understated stories exploring emotional isolation, relationships, the aftermath of war, bullfighting and professional sport.
+
+Hemingway received the 1954 Nobel Prize in Literature, and *Men Without Women* remains one of the clearest introductions to his iceberg prose style. This glossy black Grafton/HarperCollins paperback brings together Hemingway’s restraint with the kinetic drama of a classic twentieth-century boxing painting.
