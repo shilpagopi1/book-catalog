@@ -29,7 +29,7 @@ Each volume has its own dedicated folder under `public/images/books/<id>/`. Unti
 | **008** | *Twenty-One Stories* | `public/images/books/008/` | **3 WebP scans included** (`01-cover.webp` – `03-back-cover.webp`) |
 | **009** | *My Early Life* | `public/images/books/009/` | **4 WebP scans included** (`01-spine.webp` – `04-plate-omdurman.webp`) |
 | **010** | *The Book-Bills of Narcissus* | `public/images/books/010/` | `inscribed-endpaper.webp`, `half-title.webp`, `title-page.webp`, `binding-spine.webp` |
-| **011** | *Brave New World* | `public/images/books/011/` | `cover.webp`, `copyright.webp`, `bio-marks.webp`, `spine-back.webp` |
+| **011** | *Brave New World* | `public/images/books/011/` | **4 WebP scans included** (`01-cover.webp` – `04-back-cover.webp`) |
 | **012** | *Men Without Women* | `public/images/books/012/` | **4 WebP scans included** (`01-cover.webp` – `04-back-cover.webp`) |
 
 > You can also rename or add extra scans by updating the `images:` list in the corresponding Markdown file under `src/content/books/`.
