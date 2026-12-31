@@ -16,7 +16,7 @@ tags:
   - "poetry"
   - "satire"
   - "Collector’s Library"
-spineColor: "#2f5d43"
+spineColor: "#2c5d5a"
 spineTextColor: "#f3e7c6"
 spineHeight: "compact"
 spineWidth: "standard"

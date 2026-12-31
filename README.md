@@ -32,7 +32,7 @@ Each volume has its own dedicated folder under `public/images/books/<id>/`. Unti
 | **011** | *Brave New World* | `public/images/books/011/` | **4 WebP scans included** (`01-cover.webp` – `04-back-cover.webp`) |
 | **012** | *Men Without Women* | `public/images/books/012/` | **4 WebP scans included** (`01-cover.webp` – `04-back-cover.webp`) |
 | **013** | *Thoughts from Tagore* | `public/images/books/013/` | **3 WebP scans included** (`01-title-frontispiece.webp` – `03-cover.webp`) |
-| **014** | *Tales & Poems* | `public/images/books/014/` | `01-cover.webp`, `02-copyright-contents.webp`, `03-back-cover.webp` |
+| **014** | *Tales & Poems* | `public/images/books/014/` | **3 WebP scans included** (`01-cover.webp` – `03-back-cover.webp`) |
 | **015** | *Selected Writings* | `public/images/books/015/` | **3 WebP scans included** (`01-cover.webp` – `03-back-cover.webp`) |
 
 > You can also rename or add extra scans by updating the `images:` list in the corresponding Markdown file under `src/content/books/`.
